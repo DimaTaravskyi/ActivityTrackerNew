@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A830336-3CFE-4EB4-AA5F-66E5D9C09F81}|ActivityTrackerNewService\\ActivityTrackerNewService.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernewservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4A830336-3CFE-4EB4-AA5F-66E5D9C09F81}|ActivityTrackerNewService\\ActivityTrackerNewService.csproj|solutionrelative:activitytrackernewservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A830336-3CFE-4EB4-AA5F-66E5D9C09F81}|ActivityTrackerNewService\\ActivityTrackerNewService.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernewservice\\activitytrackernewservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A830336-3CFE-4EB4-AA5F-66E5D9C09F81}|ActivityTrackerNewService\\ActivityTrackerNewService.csproj|solutionrelative:activitytrackernewservice\\activitytrackernewservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A830336-3CFE-4EB4-AA5F-66E5D9C09F81}|ActivityTrackerNewService\\ActivityTrackerNewService.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernewservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A830336-3CFE-4EB4-AA5F-66E5D9C09F81}|ActivityTrackerNewService\\ActivityTrackerNewService.csproj|solutionrelative:activitytrackernewservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14BF79D-1B18-496B-A5F9-0B0C8AE6CC89}|ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernewtests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F14BF79D-1B18-496B-A5F9-0B0C8AE6CC89}|ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj|solutionrelative:activitytrackernewtests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A36C349C-A73D-4D3F-A5A6-9C51F4F80F72}|ActivityTrackerNew\\ActivityTrackerNew.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernew\\activitytrackernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A36C349C-A73D-4D3F-A5A6-9C51F4F80F72}|ActivityTrackerNew\\ActivityTrackerNew.csproj|solutionrelative:activitytrackernew\\activitytrackernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A36C349C-A73D-4D3F-A5A6-9C51F4F80F72}|ActivityTrackerNew\\ActivityTrackerNew.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernew\\activitytrackernew.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A36C349C-A73D-4D3F-A5A6-9C51F4F80F72}|ActivityTrackerNew\\ActivityTrackerNew.csproj|solutionrelative:activitytrackernew\\activitytrackernew.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14BF79D-1B18-496B-A5F9-0B0C8AE6CC89}|ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj|c:\\users\\admin\\source\\repos\\activitytrackernew\\activitytrackernewtests\\activitytrackernewtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F14BF79D-1B18-496B-A5F9-0B0C8AE6CC89}|ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj|solutionrelative:activitytrackernewtests\\activitytrackernewtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\Dockerfile",
+              "RelativeDocumentMoniker": "ActivityTrackerNewService\\Dockerfile",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\Dockerfile",
+              "RelativeToolTip": "ActivityTrackerNewService\\Dockerfile",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-15T17:30:19.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ActivityTrackerNewService",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\ActivityTrackerNewService.csproj",
+              "RelativeDocumentMoniker": "ActivityTrackerNewService\\ActivityTrackerNewService.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\ActivityTrackerNewService.csproj",
+              "RelativeToolTip": "ActivityTrackerNewService\\ActivityTrackerNewService.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T17:28:55.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActivityTrackerNew",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNew\\ActivityTrackerNew.csproj",
+              "RelativeDocumentMoniker": "ActivityTrackerNew\\ActivityTrackerNew.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNew\\ActivityTrackerNew.csproj",
+              "RelativeToolTip": "ActivityTrackerNew\\ActivityTrackerNew.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T17:28:35.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActivityTrackerNewTests",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj",
+              "RelativeDocumentMoniker": "ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj",
+              "RelativeToolTip": "ActivityTrackerNewTests\\ActivityTrackerNewTests.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T17:27:55.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\Program.cs",
+              "RelativeDocumentMoniker": "ActivityTrackerNewService\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\Program.cs",
+              "RelativeToolTip": "ActivityTrackerNewService\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:26:27.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ActivityTrackerNewTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewTests\\UnitTest1.cs",
+              "RelativeToolTip": "ActivityTrackerNewTests\\UnitTest1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:25:55.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActivityTrackerNew.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNew\\ActivityTrackerNew.cs",
+              "RelativeDocumentMoniker": "ActivityTrackerNew\\ActivityTrackerNew.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNew\\ActivityTrackerNew.cs",
+              "RelativeToolTip": "ActivityTrackerNew\\ActivityTrackerNew.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:25:19.042Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

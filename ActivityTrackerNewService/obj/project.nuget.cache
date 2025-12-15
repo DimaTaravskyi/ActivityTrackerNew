@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7zbQUg+/Z4fxpAajP20E7dL1Zw43X07EeoLgDAbZDzsc0FSWlmvNukAJmW6K3nfuFZWkzzr8RtHV7WoQLFobww==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Admin\\source\\repos\\ActivityTrackerNew\\ActivityTrackerNewService\\ActivityTrackerNewService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.19.6\\microsoft.visualstudio.azure.containers.tools.targets.1.19.6.nupkg.sha512"
+  ],
+  "logs": []
+}

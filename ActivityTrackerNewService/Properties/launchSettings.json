@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ActivityTrackerNewService": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

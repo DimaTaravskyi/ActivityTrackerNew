@@ -1,0 +1,11 @@
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\bin\Release\net8.0\ActivityTrackerNew.deps.json
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\bin\Release\net8.0\ActivityTrackerNew.dll
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\bin\Release\net8.0\ActivityTrackerNew.pdb
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ActivityTrackerNew.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ActivityTrackerNew.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ActivityTrackerNew.AssemblyInfo.cs
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ActivityTrackerNew.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ActivityTrackerNew.dll
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\refint\ActivityTrackerNew.dll
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ActivityTrackerNew.pdb
+C:\Users\Admin\source\repos\ActivityTrackerNew\ActivityTrackerNew\obj\Release\net8.0\ref\ActivityTrackerNew.dll
